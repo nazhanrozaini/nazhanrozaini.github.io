@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nazhan Rozaini Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE a designer-developer's own site, editorial and sure of itself
+   IDEA a printed studio index: giant name, hairline rules, projects listed like a book's contents
+   PICTURE the Brewing Emotions café, running, set large in a full-width blue band
+   COLOUR paper white, ink black, one electric blue; nothing else
+   TYPE Anton (condensed display) + Inter
+   LAYOUT name across the full width, info row of four, index list, feature band; phone: everything stacks */
+:root{color-scheme:light;--bg:#ffffff;--ink:#0e0e0e;--soft:#5d5d5d;--rule:#0e0e0e;--blue:#2337ff;--pale:#f2f2f2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+p{margin:0}
+h1,h2,h3{margin:0;font-weight:400}
+.pad{padding-inline:max(3vw,16px)}
+.wrap{max-width:1400px;margin:0 auto}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.disp{font-family:Anton,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;line-height:.88;letter-spacing:-.005em}
+/* top */
+.top{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 24px;padding-block:12px}
+.top b{font-weight:700;letter-spacing:-.01em}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+.top nav a{text-decoration:none;padding:8px 0}
+.top nav a:hover{color:var(--blue)}
+.dot{display:inline-flex;align-items:center;gap:8px}
+.dot::before{content:"";width:9px;height:9px;border-radius:50%;background:#16b364}
+/* hero */
+.hero{position:relative;padding-top:clamp(18px,3vw,40px)}
+.name{font-size:clamp(64px,16.6vw,252px);margin-left:-.02em}
+.name span{display:block}
+.name .two{text-align:right}
+.sticker{position:absolute;right:max(3vw,16px);top:clamp(26px,5vw,80px);width:clamp(110px,13vw,180px);aspect-ratio:1}
+.sticker svg{width:100%;height:100%;animation:spin 18s linear infinite}
+.sticker .mid{position:absolute;inset:0;display:grid;place-items:center;font-family:Anton,Impact,sans-serif;font-size:clamp(22px,2.6vw,38px);color:#fff;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.info{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--rule);margin-top:clamp(18px,3vw,36px)}
+.info div{padding:16px 18px 22px 0;border-right:1px solid var(--rule)}
+.info div+div{padding-left:18px}
+.info div:last-child{border-right:0}
+.info small{display:block;color:var(--soft);font-size:14px;margin-bottom:4px}
+.info p{font-size:clamp(17px,1.4vw,20px);font-weight:500;line-height:1.3}
+.statement{border-top:1px solid var(--rule);padding-block:clamp(36px,6vw,88px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:24px}
+.statement small{color:var(--soft);font-size:14px}
+.statement p{font-size:clamp(26px,3.3vw,50px);line-height:1.12;letter-spacing:-.025em;font-weight:500}
+.statement p em{font-style:normal;color:var(--blue)}
+/* index */
+.sec{border-top:1px solid var(--rule);padding-block:18px 0;display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.sec h2{font-size:clamp(48px,8vw,128px)}
+.sec span{color:var(--soft);font-size:15px}
+.index{list-style:none;margin:clamp(18px,3vw,36px) 0 0;padding:0;border-top:1px solid var(--rule)}
+.index li{border-bottom:1px solid var(--rule)}
+.row{display:grid;grid-template-columns:3.2em minmax(0,1.5fr) minmax(0,1.6fr) minmax(0,1fr) 5em;gap:20px;align-items:baseline;padding:22px 12px;transition:background .2s,color .2s}
+.row:hover{background:var(--blue);color:#fff}
+.row:hover .soft{color:#dfe3ff}
+.row .n{font-variant-numeric:tabular-nums;color:var(--soft)}
+.row h3{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:clamp(30px,3.6vw,54px);line-height:.95}
+.soft{color:var(--soft);font-size:16px}
+.row .yr{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+/* feature */
+.feature{background:var(--blue);color:#fff;margin-top:clamp(48px,7vw,100px)}
+.feature .wrap{padding-block:clamp(32px,5vw,72px)}
+.fhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px;margin-bottom:clamp(22px,3vw,40px)}
+.fhead h2{font-size:clamp(54px,10vw,168px)}
+.fhead p{max-width:24em;font-size:18px;color:#e4e7ff}
+.shot{border:2px solid #fff;background:#151932}
+.shot svg{display:block;width:100%;height:auto}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #ffffff80;margin-top:clamp(22px,3vw,40px)}
+.how div{padding:18px 20px 6px 0}
+.how div+div{padding-left:20px;border-left:1px solid #ffffff80}
+.how b{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:34px;display:block;line-height:1}
+.how p{color:#e4e7ff;margin-top:8px;font-size:16px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:22px;color:#e4e7ff;font-size:15px}
+/* cv */
+.cv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:clamp(18px,3vw,36px)}
+.cv h3{font-size:15px;color:var(--soft);font-weight:500;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.cv ul{list-style:none;margin:0;padding:0}
+.cv li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid #d6d6d6}
+.cv .when{color:var(--soft);font-size:15px;font-variant-numeric:tabular-nums}
+.cv b{display:block;font-weight:600;font-size:18px;line-height:1.3}
+.cv li p{color:var(--soft);font-size:15px;margin-top:4px}
+.award b{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(26px,2.6vw,36px);line-height:1;color:var(--blue)}
+.kit{font-size:clamp(24px,3vw,44px);line-height:1.25;letter-spacing:-.02em;font-weight:500;margin-top:clamp(18px,3vw,36px);max-width:26em}
+.kit span{color:var(--soft)}
+/* contact */
+.hello{border-top:1px solid var(--rule);margin-top:clamp(48px,7vw,100px);padding-top:18px}
+.hello small{color:var(--soft);font-size:15px}
+.mail{display:block;font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:clamp(40px,9.4vw,150px);line-height:.95;text-decoration:none;margin-top:12px;overflow-wrap:anywhere}
+.mail:hover{color:var(--blue)}
+.mailtext{margin-top:10px;color:var(--soft);font-size:16px;overflow-wrap:anywhere}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;border-top:1px solid var(--rule);margin-top:clamp(40px,6vw,80px);padding-block:18px 28px;font-size:15px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--blue)}
+
+.index details{border-bottom:1px solid var(--rule)}
+.index li{border-bottom:0}
+.index summary{list-style:none;cursor:pointer}
+.index summary::-webkit-details-marker{display:none}
+.plus{display:inline-block;width:22px;height:22px;position:relative;margin-left:10px;vertical-align:middle}
+.plus::before,.plus::after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:currentColor;transition:transform .25s}
+.plus::after{transform:rotate(90deg)}
+details[open] .plus::after{transform:rotate(0)}
+details[open] > summary .row{background:var(--ink);color:#fff}
+details[open] > summary .row .soft{color:#cfcfcf}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,56px);padding:clamp(20px,3vw,40px) 12px clamp(28px,4vw,52px);background:var(--pale)}
+.case h4{margin:0 0 8px;font-size:15px;color:var(--soft);font-weight:500}
+.case p{font-size:18px;line-height:1.5}
+.case ul{margin:16px 0 0;padding-left:20px}
+.case li{margin-bottom:6px;border:0}
+.case .pic{border:2px solid var(--ink);background:#fff}
+.case .pic svg{display:block;width:100%;height:auto}
+.case .tags{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:18px;font-size:15px;color:var(--soft)}
+.nums{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.nums div{padding:22px 16px 26px 0;border-right:1px solid var(--rule)}
+.nums div+div{padding-left:16px}
+.nums div:last-child{border-right:0}
+.nums b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(48px,6.4vw,104px);line-height:.9;white-space:nowrap}
+.nums b em{font-style:normal;color:var(--blue)}
+.nums span{display:block;margin-top:10px;color:var(--soft);font-size:15px;line-height:1.35}
+.process{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(18px,3vw,36px);border-top:1px solid var(--rule)}
+.process div{padding:20px 20px 10px 0;position:relative}
+.process div+div{padding-left:20px;border-left:1px solid var(--rule)}
+.process b{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(30px,3.2vw,48px);line-height:1;display:block}
+.process i{font-style:normal;color:var(--blue);font-weight:600;font-size:15px;display:block;margin-bottom:10px}
+.process p{color:var(--soft);font-size:16px;margin-top:10px}
+.process svg{width:56px;height:56px;margin-bottom:12px}
+.now{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:24px;border-top:1px solid var(--rule);padding-top:18px;margin-top:clamp(48px,7vw,100px)}
+.now small{color:var(--soft);font-size:14px}
+.now ul{list-style:none;margin:0;padding:0}
+.now li{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:baseline;padding:16px 0;border-bottom:1px solid #d6d6d6;font-size:clamp(20px,2vw,28px);font-weight:500;letter-spacing:-.015em}
+.now li span{color:var(--soft);font-size:15px;font-weight:400;letter-spacing:0}
+@media(max-width:860px){.case,.now{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.nums div{border-bottom:1px solid var(--rule)}.nums div:nth-child(2n){border-right:0}.nums div:nth-child(2n+1){padding-left:0}.nums div:last-child{grid-column:1/-1;border-bottom:0}.process{grid-template-columns:repeat(2,minmax(0,1fr))}.process div:nth-child(3){padding-left:0;border-left:0}.process div:nth-child(n+3){border-top:1px solid var(--rule)}}
+@media(max-width:520px){.process{grid-template-columns:minmax(0,1fr)}.process div+div{padding-left:0;border-left:0;border-top:1px solid var(--rule)}}
+#work .sec{margin-top:clamp(48px,7vw,100px)}
+
+::selection{background:var(--blue);color:#fff}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.name .ch{display:inline-block;animation:up .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--d)*45ms)}
+@keyframes up{from{transform:translateY(60%);opacity:0}to{transform:none;opacity:1}}
+.top nav a{position:relative}
+.top nav a::after{content:"";position:absolute;left:0;right:100%;bottom:4px;height:2px;background:var(--blue);transition:right .25s}
+.top nav a:hover::after{right:0}
+.band-dark{background:var(--ink);color:#fff;overflow:hidden;padding-block:clamp(14px,2vw,22px);margin-top:clamp(48px,7vw,100px)}
+.band-dark .track{display:flex;width:max-content;gap:40px;animation:slide 40s linear infinite}
+.band-dark span{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:clamp(34px,5vw,72px);line-height:1;white-space:nowrap;display:flex;align-items:center;gap:40px}
+.band-dark span:nth-child(even){color:transparent;-webkit-text-stroke:1.5px #fff}
+.band-dark span::after{content:"";width:.32em;height:.32em;background:var(--blue);border-radius:50%}
+@keyframes slide{to{transform:translateX(-50%)}}
+.peek{position:fixed;left:0;top:0;width:340px;pointer-events:none;z-index:30;border:2px solid var(--ink);background:#fff;opacity:0;transform:translate(-50%,-50%) scale(.85) rotate(-3deg);transition:opacity .2s,transform .25s;box-shadow:8px 8px 0 var(--blue)}
+.peek.on{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-3deg)}
+.peek svg{display:block;width:100%;height:auto}
+.contact{background:var(--blue);color:#fff;margin-top:clamp(48px,7vw,100px);padding-block:clamp(36px,6vw,90px) clamp(24px,3vw,40px)}
+.contact small{color:#dfe3ff;font-size:16px}
+.contact .mail{color:#fff;font-size:clamp(56px,13vw,220px);line-height:.85;margin-top:14px}
+.contact .mail:hover{color:#0e0e0e}
+.contact .mailtext{color:#dfe3ff}
+.clinks{list-style:none;margin:clamp(28px,4vw,56px) 0 0;padding:0;border-top:1px solid #ffffff88}
+.clinks a{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:18px;align-items:baseline;padding:20px 4px;border-bottom:1px solid #ffffff88;text-decoration:none;font-size:clamp(22px,2.4vw,34px);font-weight:500;letter-spacing:-.02em;transition:padding .25s,background .25s}
+.clinks a:hover{padding-left:18px;background:#ffffff14}
+.clinks span{font-size:15px;color:#dfe3ff;letter-spacing:0;overflow-wrap:anywhere;text-align:right}
+.clinks b{font-weight:400;transition:transform .25s}
+.clinks a:hover b{transform:translate(4px,-4px)}
+.contact footer{border-top:0;color:#dfe3ff;margin-top:clamp(28px,4vw,56px);padding:0}
+@media(prefers-reduced-motion:reduce){.name .ch,.band-dark .track{animation:none}}
+@media(max-width:520px){.clinks a{grid-template-columns:minmax(0,1fr) auto}.clinks span{grid-column:1/-1;text-align:left}}
+
+.topr{display:flex;align-items:center;gap:16px}
+.li{display:inline-flex;width:30px;height:30px;color:var(--ink);transition:color .2s,transform .2s}
+.li svg{width:100%;height:100%}
+.li:hover{color:var(--blue);transform:translateY(-2px)}
+.heroart{position:absolute;left:max(3vw,16px);top:calc(clamp(18px,3vw,40px) + .98*min(16.6vw,252px));height:calc(.74*min(16.6vw,252px));display:flex;align-items:center;gap:22px;text-decoration:none;color:var(--ink)}
+.heroart .mini{height:100%;aspect-ratio:560/400;border:2px solid var(--ink);background:#151932;transform:rotate(-3deg);box-shadow:8px 8px 0 var(--blue);transition:transform .3s,box-shadow .3s;overflow:hidden}
+.heroart .mini svg{display:block;width:100%;height:100%}
+.heroart:hover .mini{transform:rotate(0);box-shadow:12px 12px 0 var(--blue)}
+.cap{display:grid;gap:2px;max-width:11em}
+.cap small{color:var(--soft);font-size:14px}
+.cap b{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(22px,2.2vw,32px);line-height:1}
+.cap em{font-style:normal;color:var(--blue);font-weight:600;font-size:15px;margin-top:6px}
+.cv li{transition:background .2s,padding .2s}
+.cv li:hover{background:var(--pale);padding-inline:12px}
+.cv li:hover b{color:var(--blue)}
+.sec h2{transition:letter-spacing .4s}
+.sec:hover h2{letter-spacing:.01em}
+.feature .shot{box-shadow:12px 12px 0 #0e0e0e}
+@media(max-width:1100px){.heroart .cap{display:none}}
+@media(max-width:860px){.heroart{display:none}}
+
+@media (hover:hover) and (pointer:fine){
+html.cc,html.cc *{cursor:none!important}
+.cdot,.cring{position:fixed;left:0;top:0;pointer-events:none;z-index:100;border-radius:50%;transform:translate(-50%,-50%)}
+.cdot{width:8px;height:8px;background:var(--blue);transition:opacity .2s,width .2s,height .2s}
+.cring{width:38px;height:38px;border:1.5px solid var(--ink);display:grid;place-items:center;transition:width .25s,height .25s,background .25s,border-color .25s,opacity .2s;mix-blend-mode:normal}
+.cring span{font:600 12px/1 Inter,sans-serif;color:#fff;letter-spacing:.04em;opacity:0;transition:opacity .2s}
+html.on-blue .cring{border-color:#fff}
+html.on-blue .cdot{background:#fff}
+html.c-link .cring{width:62px;height:62px;background:color-mix(in srgb,var(--blue) 14%,transparent);border-color:var(--blue)}
+html.c-link.on-blue .cring{background:#ffffff22;border-color:#fff}
+html.c-open .cring{width:92px;height:92px;background:#fff;border-color:#fff}html.c-open .cring span{color:var(--blue)}
+html.c-open .cring span{opacity:1}
+html.c-open .cdot{opacity:0}
+html.c-down .cring{width:28px;height:28px}
+html.c-hide .cdot,html.c-hide .cring{opacity:0}
+}
+.steam{animation:rise 3.2s ease-in-out infinite}
+.steam:nth-of-type(2){animation-delay:1s}.steam:nth-of-type(3){animation-delay:2s}
+@keyframes rise{0%{opacity:0;transform:translateY(8px)}40%{opacity:.85}100%{opacity:0;transform:translateY(-18px)}}
+.meter{transition:width .8s ease}
+@media(prefers-reduced-motion:reduce){.sticker svg,.steam{animation:none}html{scroll-behavior:auto}}
+@media(max-width:980px){.row{grid-template-columns:2.4em minmax(0,1fr) 4.5em}.row .what{grid-column:2/-1}.row .tools{grid-column:2/-1}.row .yr{grid-row:1;grid-column:3}}
+@media(max-width:860px){.info{grid-template-columns:repeat(2,minmax(0,1fr))}.info div:nth-child(2){border-right:0}.info div:nth-child(3){padding-left:0;border-top:1px solid var(--rule)}.info div:nth-child(4){border-top:1px solid var(--rule)}.statement,.cv{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:minmax(0,1fr)}.how div+div{padding-left:0;border-left:0;border-top:1px solid #ffffff80}}
+@media(max-width:520px){.top nav{display:none}.row{padding-inline:4px}.cv li{grid-template-columns:minmax(0,1fr);gap:2px}.sticker{width:84px;right:16px;top:10px}.sticker .mid{font-size:20px}}
+/* round 3: gallery cards, buttons, chips, progress */
+.prog{position:fixed;left:0;top:0;height:3px;width:100%;background:var(--blue);transform-origin:0 50%;transform:scaleX(0);z-index:20;pointer-events:none}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(22px,3vw,36px)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border:2px solid var(--ink);background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:16px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--blue)}
+.btn.ghost{background:#fff;color:var(--ink)}
+#work .index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4vw,32px);border-top:0;margin-top:clamp(20px,3vw,40px)}
+#work .index>li{display:flex}
+#work .index details{flex:1;border:2px solid var(--ink);background:#fff;transition:transform .25s,box-shadow .25s}
+#work .index details:hover{transform:translate(-4px,-4px);box-shadow:10px 10px 0 var(--blue)}
+#work .index summary{cursor:default}
+#work .row,#work details[open]>summary .row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:16px 20px;background:#fff;color:var(--ink);border-bottom:2px solid var(--ink)}
+#work .row:hover{background:#fff;color:var(--ink)}
+#work .row .what,#work .row .tools,#work .plus{display:none}
+#work .row h3{font-size:clamp(26px,2.6vw,40px)}
+#work .row .yr{grid-row:auto;grid-column:auto;font-size:14px;font-weight:600;color:var(--blue);border:1.5px solid var(--blue);border-radius:99px;padding:5px 14px}
+#work .case{display:flex;flex-direction:column;padding:0;background:#fff}
+#work .case .pic{order:-1;border:0;border-bottom:2px solid var(--ink);overflow:hidden}
+#work .case .pic svg{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+#work details:hover .pic svg{transform:scale(1.04)}
+#work .case>div:not(.pic){padding:20px 20px 24px}
+#work .case h4{display:none}
+#work .case p{font-size:17px}
+#work .case ul{color:var(--soft);font-size:16px}
+.kitg{display:grid;gap:18px;margin-top:18px}
+.kitg small{display:block;color:var(--soft);font-size:14px;margin-bottom:8px}
+.kitg p{display:flex;flex-wrap:wrap;gap:8px}
+.kitg span{border:1.5px solid var(--ink);border-radius:99px;padding:6px 14px;font-size:15px;font-weight:500;transition:background .2s,color .2s,border-color .2s}
+.kitg span:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+@media(max-width:860px){#work .index{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){#work .index details,#work .case .pic svg,.btn{transition:none}#work .index details:hover,#work details:hover .pic svg{transform:none}}
+</style>
+</head>
+<body>
+<header class="top pad">
+  <div class="wrap">
+    <b>Nazhan Rozaini</b>
+    <nav aria-label="Main"><a href="#work">Work</a><a href="#brewing">Brewing Emotions</a><a href="#process">Process</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>
+    <span class="topr"><a class="li" href="https://www.linkedin.com/in/muhammadnazhan99" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="currentColor"/><path d="M6.5 9.5h2.6V18H6.5zM7.8 5.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM11 9.5h2.5v1.2c.4-.7 1.3-1.4 2.7-1.4 2.8 0 3.3 1.8 3.3 4.2V18h-2.6v-4c0-1 0-2.2-1.4-2.2s-1.6 1-1.6 2.1V18H11z" fill="#fff"/></svg></a><span class="dot">Available Mar 2027</span></span>
+  </div>
+</header>
+
+<main>
+<section class="hero pad" id="top">
+  <div class="wrap">
+    <h1 class="disp name" aria-label="Nazhan Rozaini"><span aria-hidden="true"><span class="ch" style="--d:0">N</span><span class="ch" style="--d:1">a</span><span class="ch" style="--d:2">z</span><span class="ch" style="--d:3">h</span><span class="ch" style="--d:4">a</span><span class="ch" style="--d:5">n</span></span><span class="two" aria-hidden="true"><span class="ch" style="--d:6">R</span><span class="ch" style="--d:7">o</span><span class="ch" style="--d:8">z</span><span class="ch" style="--d:9">a</span><span class="ch" style="--d:10">i</span><span class="ch" style="--d:11">n</span><span class="ch" style="--d:12">i</span></span></h1>
+    <a class="heroart" href="#brewing" aria-label="Now building: Brewing Emotions, jump to the case study"><span class="mini"><svg viewBox="0 0 560 400" aria-hidden="true">
+        <defs>
+          <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2342"/><stop offset="1" stop-color="#141932"/></linearGradient>
+          <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a78"/><stop offset="1" stop-color="#5b4a8a"/></linearGradient>
+          <linearGradient id="top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d39566"/><stop offset="1" stop-color="#a86d45"/></linearGradient>
+          <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b9c2da"/><stop offset=".45" stop-color="#f1f3f9"/><stop offset="1" stop-color="#8e98b6"/></linearGradient>
+          <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9a8" stop-opacity=".35"/><stop offset="1" stop-color="#ffd9a8" stop-opacity="0"/></linearGradient>
+          <clipPath id="wclip"><rect x="380" y="56" width="150" height="110" rx="6"/></clipPath>
+        </defs>
+        <rect width="560" height="400" fill="url(#wall)"/>
+        <rect x="380" y="56" width="150" height="110" rx="6" fill="url(#win)"/>
+        <g clip-path="url(#wclip)" fill="#141a38">
+          <rect x="384" y="112" width="22" height="60"/><rect x="410" y="96" width="30" height="76"/><rect x="444" y="120" width="18" height="52"/><rect x="466" y="86" width="26" height="86"/><rect x="496" y="108" width="34" height="64"/>
+          <g fill="#f2c14e" opacity=".8"><rect x="416" y="104" width="4" height="4"/><rect x="428" y="116" width="4" height="4"/><rect x="472" y="96" width="4" height="4"/><rect x="482" y="112" width="4" height="4"/><rect x="504" y="118" width="4" height="4"/></g>
+          <circle cx="508" cy="76" r="9" fill="#eef0f7"/>
+        </g>
+        <rect x="378" y="54" width="154" height="114" rx="7" fill="none" stroke="#3a4466" stroke-width="4"/>
+        <line x1="455" y1="56" x2="455" y2="166" stroke="#3a4466" stroke-width="3"/>
+        <g><rect x="40" y="96" width="150" height="8" rx="2" fill="#2b3255"/><rect x="40" y="150" width="150" height="8" rx="2" fill="#2b3255"/>
+          <rect x="52" y="74" width="20" height="22" rx="4" fill="#5fd3a6"/><rect x="80" y="68" width="16" height="28" rx="4" fill="#7fb2ff"/><rect x="104" y="78" width="24" height="18" rx="4" fill="#ff7a5c"/><rect x="136" y="72" width="18" height="24" rx="4" fill="#f2c14e"/>
+          <g fill="#eef0f7"><path d="M54 132h20l-3 18H57z"/><path d="M84 132h20l-3 18H87z"/><path d="M114 132h20l-3 18h-14z"/></g></g>
+        <path d="M282 30 L232 270 L332 270 Z" fill="url(#cone)"/>
+        <line x1="282" y1="0" x2="282" y2="22" stroke="#3a4466" stroke-width="2"/>
+        <path d="M268 22h28l-6 12h-16z" fill="#3a4466"/><circle cx="282" cy="36" r="4" fill="#ffd9a8"/>
+        <rect x="0" y="292" width="560" height="108" fill="#2a1f1a"/>
+        <g fill="#33261f"><rect x="20" y="314" width="120" height="70" rx="4"/><rect x="160" y="314" width="120" height="70" rx="4"/><rect x="300" y="314" width="120" height="70" rx="4"/><rect x="440" y="314" width="120" height="70" rx="4"/></g>
+        <rect x="0" y="276" width="560" height="20" fill="url(#top)"/>
+        <rect x="0" y="296" width="560" height="5" fill="#000" opacity=".25"/>
+        <g transform="translate(110 186)">
+          <rect x="6" y="0" width="38" height="30" rx="6" fill="#7a4a2c"/><rect x="0" y="28" width="50" height="62" rx="8" fill="#3a4466"/><rect x="10" y="44" width="30" height="8" rx="4" fill="#7fb2ff" opacity=".7"/><rect x="18" y="64" width="14" height="18" rx="3" fill="#2b3352"/>
+        </g>
+        <g transform="translate(196 132)">
+          <rect x="0" y="0" width="172" height="144" rx="14" fill="url(#metal)"/>
+          <rect x="0" y="0" width="172" height="34" rx="14" fill="#3a4466"/><rect x="0" y="22" width="172" height="12" fill="#3a4466"/>
+          <circle cx="146" cy="17" r="7" fill="#5fd3a6"/>
+          <rect x="16" y="12" width="64" height="10" rx="5" fill="#7fb2ff" opacity=".7"/>
+          <rect x="52" y="44" width="68" height="22" rx="6" fill="#2b3352"/><rect x="76" y="66" width="20" height="14" fill="#2b3352"/>
+          <rect x="34" y="128" width="104" height="10" rx="3" fill="#5a6383"/>
+        </g>
+        <g transform="translate(262 224)">
+          <path d="M0 0h44l-5 34a8 8 0 0 1-8 7H13a8 8 0 0 1-8-7z" fill="#f4f1ec"/>
+          <path d="M44 8h6a8 8 0 0 1 0 16h-4" fill="none" stroke="#f4f1ec" stroke-width="5"/>
+          <ellipse cx="22" cy="2" rx="21" ry="4" fill="#7a4a2c"/>
+        </g>
+        <g fill="none" stroke="#eef0f7" stroke-width="3" stroke-linecap="round" opacity=".8">
+          <path class="steam" d="M276 212c-6-8 6-14 0-22"/><path class="steam" d="M286 214c-6-8 6-14 0-22"/><path class="steam" d="M296 212c-6-8 6-14 0-22"/>
+        </g>
+        <g transform="translate(398 236)"><path d="M6 0h26l4 40H2z" fill="#c9d1e6"/><path d="M32 8l12 4-10 6" fill="#c9d1e6"/><rect x="2" y="36" width="34" height="4" fill="#8e98b6"/></g>
+        <g transform="translate(22 304)" font-family="Inter">
+          <rect width="214" height="84" rx="12" fill="#0b0d17" opacity=".9"/>
+          <text x="14" y="24" fill="#a9b0c8" font-size="12">Player state</text>
+          <text x="200" y="24" text-anchor="end" fill="#a9b0c8" font-size="11">Nice pace</text>
+          <text x="14" y="50" fill="#5fd3a6" font-size="21" font-weight="700" font-family="Outfit, Inter, sans-serif">Engaged</text>
+          <rect x="14" y="62" width="186" height="8" rx="4" fill="#262c45"/>
+          <rect x="14" y="62" width="124" height="8" rx="4" fill="#5fd3a6"/>
+        </g>
+        <g transform="translate(370 304)" font-family="Inter" font-size="12">
+          <rect width="168" height="84" rx="12" fill="#0b0d17" opacity=".9"/>
+          <text x="14" y="22" fill="#a9b0c8">Latte · order 3</text>
+          <text x="14" y="42" fill="#5fd3a6">✓ Grind 18 g</text>
+          <text x="14" y="58" fill="#5fd3a6">✓ Tamp</text>
+          <text x="14" y="74" fill="#ff7a5c" font-weight="600">▸ Brew 36 ml</text>
+        </g>
+      </svg></span><span class="cap"><small>Now building</small><b>Brewing Emotions</b><em>See the case study ↓</em></span></a>
+    <div class="sticker" aria-label="Open to internships, March to June 2027">
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <defs><path id="circ" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+        <circle cx="100" cy="100" r="98" fill="#2337ff"/>
+        <text font-family="Inter" font-weight="700" font-size="17" letter-spacing="2.6" fill="#fff"><textPath href="#circ">OPEN TO INTERNSHIPS · MAR – JUN 2027 · </textPath></text>
+      </svg>
+      <span class="mid">2027</span>
+    </div>
+    <div class="info">
+      <div><small>Based in</small><p>Seremban, Negeri Sembilan</p></div>
+      <div><small>Studying</small><p>Multimedia Computing, UiTM Melaka</p></div>
+      <div><small>Makes</small><p>Games in Unity, web systems in Java and PHP</p></div>
+      <div><small>Internship</small><p>15 March – 18 June 2027</p></div>
+    </div>
+    <div class="statement">
+      <small>About</small>
+      <div><p>I build things people actually use: <em>a barista game that notices when you're stuck</em>, a system that replaced an IT team's paper forms, and a lot of laptops that all needed to work by Monday.</p><div class="cta"><a class="btn" href="mailto:nazhanrozaini@gmail.com">Email me ↗</a><a class="btn ghost" href="#work">See my work ↓</a></div></div>
+    </div>
+    <div class="nums" aria-label="By the numbers">
+      <div><b>6</b><span>months as an IT technician intern</span></div>
+      <div><b>15<em>+</em></b><span>client sites served, from DBKL to Proton</span></div>
+      <div><b>2<em>×</em></b><span>third place, UiTM competitions in 2026</span></div>
+      <div><b>3.30</b><span>degree CGPA, final year</span></div>
+      <div><b>3</b><span>player emotions my game can detect</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="work">
+  <div class="wrap">
+    <div class="sec"><h2 class="disp">Work</h2><span>Six projects, from games to IT systems</span></div>
+    <ol class="index">
+      <li><details open><summary><div class="row"><span class="n">1</span><h3>Brewing Emotions</h3><p class="soft what">Barista training game that adapts to how the player feels</p><p class="soft tools">Unity, C#</p><span class="yr">Game<span class="plus" aria-hidden="true"></span></span></div></summary>
+        <div class="case"><div><h4>What it is</h4><p>My final year project. Players learn to grind, tamp, brew and steam milk, while the game watches how they are doing.</p><ul><li>Four behaviour signals decide if a player is engaged, frustrated or bored.</li><li>Timers, hints and feedback tone change on the spot.</li><li>Built with the ADDIE model, tested with real players using CSV logs.</li></ul><div class="tags"><span>Unity 6</span><span>C#</span><span>NavMesh</span><span>Git LFS</span></div><p style="margin-top:18px"><a href="#brewing" style="font-weight:600;color:var(--blue)">See the full case study ↓</a></p></div><div class="pic"><svg viewBox="0 0 600 380" aria-hidden="true" font-family="Inter">
+              <rect width="600" height="380" fill="#151932"/>
+              <text x="30" y="44" fill="#a7aab8" font-size="15">What the game watches</text>
+              <g font-size="14" fill="#f3f1ec">
+                <text x="30" y="88">Errors this order</text><rect x="230" y="76" width="320" height="14" rx="7" fill="#2a2d3a"/><rect x="230" y="76" width="60" height="14" rx="7" fill="#3ddc97"/>
+                <text x="30" y="128">Time per step</text><rect x="230" y="116" width="320" height="14" rx="7" fill="#2a2d3a"/><rect x="230" y="116" width="170" height="14" rx="7" fill="#3ddc97"/>
+                <text x="30" y="168">Interactions</text><rect x="230" y="156" width="320" height="14" rx="7" fill="#2a2d3a"/><rect x="230" y="156" width="210" height="14" rx="7" fill="#3ddc97"/>
+                <text x="30" y="208">Hints used</text><rect x="230" y="196" width="320" height="14" rx="7" fill="#2a2d3a"/><rect x="230" y="196" width="30" height="14" rx="7" fill="#3ddc97"/>
+              </g>
+              <line x1="30" y1="240" x2="570" y2="240" stroke="#2a2d3a"/>
+              <g font-size="14">
+                <rect x="30" y="262" width="166" height="92" rx="14" fill="#3ddc9722" stroke="#3ddc97" stroke-width="2"/><text x="46" y="292" fill="#3ddc97" font-weight="700" font-size="18">Engaged</text><text x="46" y="318" fill="#f3f1ec">Keep the pace</text>
+                <rect x="216" y="262" width="166" height="92" rx="14" fill="#2a2d3a"/><text x="232" y="292" fill="#ff8a63" font-weight="700" font-size="18">Frustrated</text><text x="232" y="318" fill="#a7aab8">Slower timer, hints on</text>
+                <rect x="402" y="262" width="168" height="92" rx="14" fill="#2a2d3a"/><text x="418" y="292" fill="#8fb0ff" font-weight="700" font-size="18">Bored</text><text x="418" y="318" fill="#a7aab8">Harder, fewer hints</text>
+              </g>
+            </svg></div></div></details></li>
+      <li><details open><summary><div class="row"><span class="n">2</span><h3>e-Mendapat Hotel</h3><p class="soft what">Hotel booking web app with payments and an admin dashboard, built in a team of five</p><p class="soft tools">Java Servlets, JSP, MySQL</p><span class="yr">Web<span class="plus" aria-hidden="true"></span></span></div></summary>
+        <div class="case"><div><h4>What it is</h4><p>A full booking system for a hotel. I worked as a programmer in a team of five, following the Waterfall model from requirements to testing.</p><ul><li>Customers register, book, change or cancel rooms and pay by card or bank transfer.</li><li>MVC structure: servlet controllers, a DAO layer and JSP views.</li><li>Six-table MySQL database, plus an admin dashboard to verify payments.</li></ul><div class="tags"><span>Java Servlets</span><span>JSP</span><span>MySQL</span><span>Bootstrap</span></div></div><div class="pic"><svg viewBox="0 0 600 380" aria-hidden="true" font-family="Inter">
+              <rect width="600" height="380" fill="#f6f4ef"/>
+              <rect width="600" height="52" fill="#0f2f2a"/><text x="24" y="33" fill="#fff" font-weight="700" font-size="17">e-Mendapat</text>
+              <g fill="#cfe9e3" font-size="13"><text x="330" y="32">Rooms</text><text x="392" y="32">Bookings</text><text x="466" y="32">Payments</text></g>
+              <text x="24" y="92" fill="#0f2f2a" font-size="22" font-weight="700">Find your room</text>
+              <g font-size="13" fill="#4b5a57"><rect x="24" y="108" width="170" height="38" rx="8" fill="#fff" stroke="#d9d5cc"/><text x="38" y="132">Check-in · 15 Mar</text><rect x="204" y="108" width="170" height="38" rx="8" fill="#fff" stroke="#d9d5cc"/><text x="218" y="132">Check-out · 17 Mar</text><rect x="384" y="108" width="100" height="38" rx="8" fill="#fff" stroke="#d9d5cc"/><text x="398" y="132">2 guests</text></g>
+              <rect x="494" y="108" width="82" height="38" rx="8" fill="#0f7a6a"/><text x="535" y="132" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Search</text>
+              <g font-size="13">
+                <g transform="translate(24 166)"><rect width="176" height="190" rx="12" fill="#fff" stroke="#e3dfd6"/><rect width="176" height="92" rx="12" fill="#8fc7bb"/><rect y="80" width="176" height="12" fill="#8fc7bb"/><text x="14" y="118" fill="#0f2f2a" font-weight="700">Standard Double</text><text x="14" y="140" fill="#4b5a57">RM200 / night</text><rect x="14" y="152" width="80" height="26" rx="6" fill="#0f7a6a"/><text x="54" y="169" text-anchor="middle" fill="#fff" font-size="12">Book</text></g>
+                <g transform="translate(212 166)"><rect width="176" height="190" rx="12" fill="#fff" stroke="#e3dfd6"/><rect width="176" height="92" rx="12" fill="#e8ad2a"/><rect y="80" width="176" height="12" fill="#e8ad2a"/><text x="14" y="118" fill="#0f2f2a" font-weight="700">Silver Double</text><text x="14" y="140" fill="#4b5a57">RM180 / night</text><rect x="14" y="152" width="80" height="26" rx="6" fill="#0f7a6a"/><text x="54" y="169" text-anchor="middle" fill="#fff" font-size="12">Book</text></g>
+                <g transform="translate(400 166)"><rect width="176" height="190" rx="12" fill="#fff" stroke="#e3dfd6"/><rect width="176" height="92" rx="12" fill="#5b45d6"/><rect y="80" width="176" height="12" fill="#5b45d6"/><text x="14" y="118" fill="#0f2f2a" font-weight="700">Premium Double</text><text x="14" y="140" fill="#4b5a57">RM400 / night</text><rect x="14" y="152" width="80" height="26" rx="6" fill="#0f7a6a"/><text x="54" y="169" text-anchor="middle" fill="#fff" font-size="12">Book</text></g>
+              </g>
+            </svg></div></div></details></li>
+      <li><details open><summary><div class="row"><span class="n">3</span><h3>Whiskers &amp; Wraiths</h3><p class="soft what">2D platformer about a cat and some ghosts, my first full game</p><p class="soft tools">Construct 3</p><span class="yr">Game<span class="plus" aria-hidden="true"></span></span></div></summary>
+        <div class="case"><div><h4>What it is</h4><p>My first complete game, made for my Game Design course. A cat jumps across haunted platforms and dodges ghosts.</p><ul><li>Sprite animation and event-based game logic.</li><li>Sound effects, music and hand-built levels.</li><li>Taught me the full loop from idea to a playable build.</li></ul><div class="tags"><span>Construct 3</span><span>Pixel art</span><span>Level design</span></div></div><div class="pic"><svg viewBox="0 0 600 380" aria-hidden="true" font-family="Inter">
+              <rect width="600" height="380" fill="#1b1440"/>
+              <circle cx="500" cy="80" r="34" fill="#f3f1ec" opacity=".9"/>
+              <g fill="#2a2160"><rect x="0" y="230" width="120" height="150"/><rect x="420" y="200" width="180" height="180"/></g>
+              <g fill="#e8ad2a"><rect x="0" y="320" width="600" height="60"/><rect x="150" y="262" width="110" height="18"/><rect x="300" y="206" width="110" height="18"/><rect x="450" y="150" width="110" height="18"/></g>
+              <g fill="#b07c12"><rect x="0" y="320" width="600" height="6"/></g>
+              <g transform="translate(180 220)"><rect width="40" height="36" rx="10" fill="#ff6a3d"/><path d="M5 3l6-14 7 14zM22 3l7-14 6 14z" fill="#ff6a3d"/><circle cx="13" cy="16" r="3.5" fill="#1b1440"/><circle cx="27" cy="16" r="3.5" fill="#1b1440"/><path d="M40 22q14-4 10-18" stroke="#ff6a3d" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+              <g transform="translate(330 120)" opacity=".92"><path d="M0 40a22 22 0 0 1 44 0v24l-7-6-7 6-8-6-7 6-8-6-7 6z" fill="#dfe4ff"/><circle cx="15" cy="34" r="3.5" fill="#1b1440"/><circle cx="29" cy="34" r="3.5" fill="#1b1440"/></g>
+              <g fill="#f3f1ec" font-size="16" font-weight="700"><text x="24" y="36">♥ ♥ ♥</text><text x="576" y="36" text-anchor="end">✦ 240</text></g>
+            </svg></div></div></details></li>
+      <li><details open><summary><div class="row"><span class="n">4</span><h3>Food Delivery Survey</h3><p class="soft what">Survey data cleaned and encoded into a 500-row dataset for modelling</p><p class="soft tools">Python, Jupyter</p><span class="yr">Data<span class="plus" aria-hidden="true"></span></span></div></summary>
+        <div class="case"><div><h4>What it is</h4><p>A data modelling project on how students use food delivery apps, from collecting answers to preparing them for machine learning.</p><ul><li>Collected real responses through Google Forms.</li><li>Built and cleaned a 500-row dataset.</li><li>Encoded nominal, ordinal and target variables in Python.</li></ul><div class="tags"><span>Python</span><span>Pandas</span><span>Jupyter</span><span>Excel</span></div></div><div class="pic"><svg viewBox="0 0 600 380" aria-hidden="true" font-family="ui-monospace, Menlo, monospace">
+              <rect width="600" height="380" fill="#0f1420"/>
+              <g font-size="13"><text x="24" y="36" fill="#5d8bff">In [7]:</text><text x="90" y="36" fill="#f3f1ec">df.groupby("app")["orders"].mean().plot.bar()</text></g>
+              <g transform="translate(60 70)">
+                <line x1="0" y1="250" x2="500" y2="250" stroke="#2a2d3a" stroke-width="2"/>
+                <rect x="20" y="110" width="70" height="140" rx="6" fill="#5d8bff"/><rect x="120" y="60" width="70" height="190" rx="6" fill="#ff6a3d"/><rect x="220" y="140" width="70" height="110" rx="6" fill="#5d8bff"/><rect x="320" y="170" width="70" height="80" rx="6" fill="#5d8bff"/><rect x="420" y="200" width="70" height="50" rx="6" fill="#5d8bff"/>
+                <g fill="#a7aab8" font-size="12" text-anchor="middle"><text x="55" y="272">App A</text><text x="155" y="272">App B</text><text x="255" y="272">App C</text><text x="355" y="272">App D</text><text x="455" y="272">Other</text></g>
+              </g>
+            </svg></div></div></details></li>
+      <li><details open><summary><div class="row"><span class="n">5</span><h3>Bakery Ordering</h3><p class="soft what">Ordering system and website where customers browse, order and pay</p><p class="soft tools">PHP, MySQL, Java, C++</p><span class="yr">Web<span class="plus" aria-hidden="true"></span></span></div></summary>
+        <div class="case"><div><h4>What it is</h4><p>A diploma project: an ordering system for a bakery with a customer-facing website.</p><ul><li>Order logic written in C++ and Java.</li><li>MySQL database designed in MySQL Workbench.</li><li>PHP and HTML site for browsing, ordering and paying online.</li></ul><div class="tags"><span>PHP</span><span>MySQL</span><span>Java</span><span>C++</span></div></div><div class="pic"><svg viewBox="0 0 600 380" aria-hidden="true" font-family="Inter">
+              <rect width="600" height="380" fill="#fff8ec"/>
+              <text x="24" y="44" fill="#3a2408" font-size="22" font-weight="700">Today's bakes</text>
+              <g font-size="13" fill="#3a2408">
+                <g transform="translate(24 66)"><rect width="122" height="140" rx="12" fill="#fff" stroke="#efe2c8"/><ellipse cx="61" cy="52" rx="38" ry="24" fill="#d98a3a"/><text x="12" y="104" font-weight="700">Croissant</text><text x="12" y="124">RM4.50</text></g>
+                <g transform="translate(158 66)"><rect width="122" height="140" rx="12" fill="#fff" stroke="#efe2c8"/><circle cx="61" cy="52" r="28" fill="#7a4a2c"/><circle cx="61" cy="52" r="10" fill="#fff8ec"/><text x="12" y="104" font-weight="700">Donut</text><text x="12" y="124">RM3.00</text></g>
+                <g transform="translate(24 216)"><rect width="122" height="140" rx="12" fill="#fff" stroke="#efe2c8"/><rect x="26" y="30" width="70" height="44" rx="10" fill="#e8ad2a"/><text x="12" y="104" font-weight="700">Kaya bun</text><text x="12" y="124">RM2.80</text></g>
+                <g transform="translate(158 216)"><rect width="122" height="140" rx="12" fill="#fff" stroke="#efe2c8"/><path d="M30 74l31-46 31 46z" fill="#ff6a3d"/><text x="12" y="104" font-weight="700">Cheese tart</text><text x="12" y="124">RM5.20</text></g>
+              </g>
+              <g transform="translate(300 66)" font-size="14" fill="#3a2408"><rect width="276" height="290" rx="14" fill="#3a2408"/><text x="20" y="36" fill="#fff8ec" font-weight="700" font-size="17">Your order</text>
+                <g fill="#f3e6cc"><text x="20" y="74">2 × Croissant</text><text x="256" y="74" text-anchor="end">RM9.00</text><text x="20" y="104">1 × Cheese tart</text><text x="256" y="104" text-anchor="end">RM5.20</text><text x="20" y="134">3 × Kaya bun</text><text x="256" y="134" text-anchor="end">RM8.40</text></g>
+                <line x1="20" y1="156" x2="256" y2="156" stroke="#6b4a22"/><text x="20" y="186" fill="#fff8ec" font-weight="700">Total</text><text x="256" y="186" text-anchor="end" fill="#e8ad2a" font-weight="700" font-size="18">RM22.60</text>
+                <rect x="20" y="222" width="236" height="44" rx="10" fill="#e8ad2a"/><text x="138" y="250" text-anchor="middle" font-weight="700">Pay now</text></g>
+            </svg></div></div></details></li>
+      <li><details open><summary><div class="row"><span class="n">6</span><h3>Device Maintenance System</h3><p class="soft what">Web system that replaced Excel sheets and paper forms for an IT team</p><p class="soft tools">PHP, MySQL, JavaScript</p><span class="yr">Web<span class="plus" aria-hidden="true"></span></span></div></summary>
+        <div class="case"><div><h4>What it is</h4><p>My diploma internship project at Haynik Holdings. The warehouse team tracked devices, repairs and deployments in Excel and on paper forms, so I built one place to keep it all.</p><ul><li>Admin and staff logins, each with their own pages.</li><li>Records every device, its maintenance history and deployment progress.</li><li>Planned with a context diagram, DFD and ERD, then checked with unit, integration and system testing.</li></ul><div class="tags"><span>PHP</span><span>MySQL</span><span>HTML / CSS</span><span>JavaScript</span><span>XAMPP</span></div></div><div class="pic"><svg viewBox="0 0 600 380" aria-hidden="true" font-family="Inter">
+              <rect width="600" height="380" fill="#f4f6fb"/>
+              <rect width="150" height="380" fill="#0e1b3d"/><text x="20" y="38" fill="#fff" font-weight="700" font-size="16">IT Assets</text>
+              <g font-size="13" fill="#aeb8d6"><rect x="12" y="62" width="126" height="32" rx="6" fill="#2337ff"/><text x="24" y="83" fill="#fff">Devices</text><text x="24" y="126">Maintenance</text><text x="24" y="162">Deployments</text><text x="24" y="198">Staff</text></g>
+              <text x="174" y="44" fill="#0e1b3d" font-size="20" font-weight="700">Devices</text>
+              <rect x="492" y="24" width="86" height="30" rx="6" fill="#2337ff"/><text x="535" y="44" text-anchor="middle" fill="#fff" font-size="12" font-weight="600">+ Add</text>
+              <g font-size="12"><rect x="174" y="72" width="404" height="34" fill="#e3e8f4"/><g fill="#4a5677" font-weight="600"><text x="186" y="94">Model</text><text x="300" y="94">Serial no.</text><text x="412" y="94">Status</text></g>
+                <g fill="#0e1b3d"><rect x="174" y="106" width="404" height="40" fill="#fff"/><text x="186" y="131">Dell Latitude</text><text x="300" y="131">5CG21••••</text><rect x="410" y="117" width="78" height="20" rx="10" fill="#d8f5e7"/><text x="449" y="131" text-anchor="middle" fill="#108a54">Deployed</text>
+                <rect x="174" y="148" width="404" height="40" fill="#fff"/><text x="186" y="173">HP ProBook</text><text x="300" y="173">8CG04••••</text><rect x="410" y="159" width="78" height="20" rx="10" fill="#fff0d6"/><text x="449" y="173" text-anchor="middle" fill="#a86a00">Repair</text>
+                <rect x="174" y="190" width="404" height="40" fill="#fff"/><text x="186" y="215">Lenovo V14</text><text x="300" y="215">PF3K1••••</text><rect x="410" y="201" width="78" height="20" rx="10" fill="#e3e8ff"/><text x="449" y="215" text-anchor="middle" fill="#2337ff">In stock</text></g></g>
+              <g transform="translate(174 252)" font-size="12"><rect width="404" height="104" rx="10" fill="#fff" stroke="#e3e8f4"/><text x="16" y="28" fill="#4a5677" font-weight="600">Maintenance history · HP ProBook</text><g fill="#0e1b3d"><circle cx="22" cy="52" r="4" fill="#2337ff"/><text x="34" y="56">Battery replaced</text><circle cx="22" cy="78" r="4" fill="#aeb8d6"/><text x="34" y="82">Windows image redeployed</text></g></g>
+            </svg></div></div></details></li>
+    </ol>
+  </div>
+</section>
+
+<section class="feature pad" id="brewing">
+  <div class="wrap">
+    <div class="fhead"><h2 class="disp">Brewing Emotions</h2><p>My final year project. A first-person barista game that teaches beginners to make espresso drinks, and quietly changes how it teaches when you get frustrated or bored.</p></div>
+    <figure class="shot" style="margin:0" role="img" aria-label="Brewing Emotions: a café counter at night with a live player-state meter and a latte recipe tracker"><svg viewBox="0 0 560 400" aria-hidden="true">
+        <defs>
+          <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2342"/><stop offset="1" stop-color="#141932"/></linearGradient>
+          <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a78"/><stop offset="1" stop-color="#5b4a8a"/></linearGradient>
+          <linearGradient id="top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d39566"/><stop offset="1" stop-color="#a86d45"/></linearGradient>
+          <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b9c2da"/><stop offset=".45" stop-color="#f1f3f9"/><stop offset="1" stop-color="#8e98b6"/></linearGradient>
+          <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9a8" stop-opacity=".35"/><stop offset="1" stop-color="#ffd9a8" stop-opacity="0"/></linearGradient>
+          <clipPath id="wclip"><rect x="380" y="56" width="150" height="110" rx="6"/></clipPath>
+        </defs>
+        <rect width="560" height="400" fill="url(#wall)"/>
+        <rect x="380" y="56" width="150" height="110" rx="6" fill="url(#win)"/>
+        <g clip-path="url(#wclip)" fill="#141a38">
+          <rect x="384" y="112" width="22" height="60"/><rect x="410" y="96" width="30" height="76"/><rect x="444" y="120" width="18" height="52"/><rect x="466" y="86" width="26" height="86"/><rect x="496" y="108" width="34" height="64"/>
+          <g fill="#f2c14e" opacity=".8"><rect x="416" y="104" width="4" height="4"/><rect x="428" y="116" width="4" height="4"/><rect x="472" y="96" width="4" height="4"/><rect x="482" y="112" width="4" height="4"/><rect x="504" y="118" width="4" height="4"/></g>
+          <circle cx="508" cy="76" r="9" fill="#eef0f7"/>
+        </g>
+        <rect x="378" y="54" width="154" height="114" rx="7" fill="none" stroke="#3a4466" stroke-width="4"/>
+        <line x1="455" y1="56" x2="455" y2="166" stroke="#3a4466" stroke-width="3"/>
+        <g><rect x="40" y="96" width="150" height="8" rx="2" fill="#2b3255"/><rect x="40" y="150" width="150" height="8" rx="2" fill="#2b3255"/>
+          <rect x="52" y="74" width="20" height="22" rx="4" fill="#5fd3a6"/><rect x="80" y="68" width="16" height="28" rx="4" fill="#7fb2ff"/><rect x="104" y="78" width="24" height="18" rx="4" fill="#ff7a5c"/><rect x="136" y="72" width="18" height="24" rx="4" fill="#f2c14e"/>
+          <g fill="#eef0f7"><path d="M54 132h20l-3 18H57z"/><path d="M84 132h20l-3 18H87z"/><path d="M114 132h20l-3 18h-14z"/></g></g>
+        <path d="M282 30 L232 270 L332 270 Z" fill="url(#cone)"/>
+        <line x1="282" y1="0" x2="282" y2="22" stroke="#3a4466" stroke-width="2"/>
+        <path d="M268 22h28l-6 12h-16z" fill="#3a4466"/><circle cx="282" cy="36" r="4" fill="#ffd9a8"/>
+        <rect x="0" y="292" width="560" height="108" fill="#2a1f1a"/>
+        <g fill="#33261f"><rect x="20" y="314" width="120" height="70" rx="4"/><rect x="160" y="314" width="120" height="70" rx="4"/><rect x="300" y="314" width="120" height="70" rx="4"/><rect x="440" y="314" width="120" height="70" rx="4"/></g>
+        <rect x="0" y="276" width="560" height="20" fill="url(#top)"/>
+        <rect x="0" y="296" width="560" height="5" fill="#000" opacity=".25"/>
+        <g transform="translate(110 186)">
+          <rect x="6" y="0" width="38" height="30" rx="6" fill="#7a4a2c"/><rect x="0" y="28" width="50" height="62" rx="8" fill="#3a4466"/><rect x="10" y="44" width="30" height="8" rx="4" fill="#7fb2ff" opacity=".7"/><rect x="18" y="64" width="14" height="18" rx="3" fill="#2b3352"/>
+        </g>
+        <g transform="translate(196 132)">
+          <rect x="0" y="0" width="172" height="144" rx="14" fill="url(#metal)"/>
+          <rect x="0" y="0" width="172" height="34" rx="14" fill="#3a4466"/><rect x="0" y="22" width="172" height="12" fill="#3a4466"/>
+          <circle cx="146" cy="17" r="7" class="hud-state" fill="#5fd3a6"/>
+          <rect x="16" y="12" width="64" height="10" rx="5" fill="#7fb2ff" opacity=".7"/>
+          <rect x="52" y="44" width="68" height="22" rx="6" fill="#2b3352"/><rect x="76" y="66" width="20" height="14" fill="#2b3352"/>
+          <rect x="34" y="128" width="104" height="10" rx="3" fill="#5a6383"/>
+        </g>
+        <g transform="translate(262 224)">
+          <path d="M0 0h44l-5 34a8 8 0 0 1-8 7H13a8 8 0 0 1-8-7z" fill="#f4f1ec"/>
+          <path d="M44 8h6a8 8 0 0 1 0 16h-4" fill="none" stroke="#f4f1ec" stroke-width="5"/>
+          <ellipse cx="22" cy="2" rx="21" ry="4" fill="#7a4a2c"/>
+        </g>
+        <g fill="none" stroke="#eef0f7" stroke-width="3" stroke-linecap="round" opacity=".8">
+          <path class="steam" d="M276 212c-6-8 6-14 0-22"/><path class="steam" d="M286 214c-6-8 6-14 0-22"/><path class="steam" d="M296 212c-6-8 6-14 0-22"/>
+        </g>
+        <g transform="translate(398 236)"><path d="M6 0h26l4 40H2z" fill="#c9d1e6"/><path d="M32 8l12 4-10 6" fill="#c9d1e6"/><rect x="2" y="36" width="34" height="4" fill="#8e98b6"/></g>
+        <g transform="translate(22 304)" font-family="Inter">
+          <rect width="214" height="84" rx="12" fill="#0b0d17" opacity=".9"/>
+          <text x="14" y="24" fill="#a9b0c8" font-size="12">Player state</text>
+          <text id="hudTip" x="200" y="24" text-anchor="end" fill="#a9b0c8" font-size="11">Nice pace</text>
+          <text id="hudName" class="hud-state" x="14" y="50" fill="#5fd3a6" font-size="21" font-weight="700" font-family="Outfit, Inter, sans-serif">Engaged</text>
+          <rect x="14" y="62" width="186" height="8" rx="4" fill="#262c45"/>
+          <rect id="hudBar" class="meter hud-state" x="14" y="62" width="124" height="8" rx="4" fill="#5fd3a6"/>
+        </g>
+        <g transform="translate(370 304)" font-family="Inter" font-size="12">
+          <rect width="168" height="84" rx="12" fill="#0b0d17" opacity=".9"/>
+          <text x="14" y="22" fill="#a9b0c8">Latte · order 3</text>
+          <text x="14" y="42" fill="#5fd3a6">✓ Grind 18 g</text>
+          <text x="14" y="58" fill="#5fd3a6">✓ Tamp</text>
+          <text x="14" y="74" fill="#ff7a5c" font-weight="600">▸ Brew 36 ml</text>
+        </g>
+      </svg></figure>
+    <div class="how">
+      <div><b>Watch</b><p>Every order logs mistakes, time per step, clicks and hint use. No camera or sensors.</p></div>
+      <div><b>Read</b><p>Simple rules turn those numbers into a state: engaged, frustrated or bored.</p></div>
+      <div><b>Adapt</b><p>Frustrated players get slower timers and kinder feedback. Bored players get a harder challenge.</p></div>
+    </div>
+    <div class="facts"><span>Unity 6 · C#</span><span>NavMesh customer AI</span><span>Brewing and steaming minigames</span><span>CSV logging for user testing</span><span>ADDIE model</span></div>
+  </div>
+</section>
+
+<div class="band-dark" aria-hidden="true"><div class="track"><span>Games</span><span>Web systems</span><span>IT support</span><span>Multimedia</span><span>Unity</span><span>Java</span><span>Games</span><span>Web systems</span><span>IT support</span><span>Multimedia</span><span>Unity</span><span>Java</span></div></div>
+<section class="pad" id="cv">
+  <div class="wrap">
+    <div class="sec" style="margin-top:clamp(36px,5vw,72px)"><h2 class="disp">CV</h2><span>CGPA 3.30</span></div>
+    <div class="cv">
+      <div>
+        <h3>Experience</h3>
+        <ul>
+          <li><span class="when">Sep 2024 – Feb 2025</span><div><b>IT Technician Intern, Haynik Holdings</b><p>6 months, with ICT Zone Ventures. Deployed Windows images, joined laptops to domains and installed SAP for a Pos Malaysia rollout. Fixed PCs at 15+ client sites, including DBKL and Mahkamah Syariah. Built a PHP and MySQL system to replace the team's Excel sheets and paper forms.</p></div></li>
+          <li><span class="when">Nov 2026</span><div><b>Facilitator, Netizen Hero SULAM</b><p>Taught students at SMKA Tun Perak to spot phishing and scam messages.</p></div></li>
+          <li><span class="when">UiTM Pahang</span><div><b>Exco Multimedia, Gerakan Sukarelawan Mahasiswa</b><p>Designed event posters, joined orphanage visits and a zoo clean-up.</p></div></li>
+        </ul>
+        <h3 style="margin-top:36px">Education</h3>
+        <ul>
+          <li><span class="when">2025 – now</span><div><b>BSc (Hons.) Computer Science, Multimedia Computing</b><p>UiTM Melaka, Kampus Jasin</p></div></li>
+          <li><span class="when">2022 – 2025</span><div><b>Diploma in Computer Science</b><p>UiTM Pahang, Kampus Raub</p></div></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Awards</h3>
+        <ul class="award">
+          <li><span class="when">2026</span><div><b>3rd · Datathon</b><p>Big Data Lab, FSKM, UiTM Cawangan Melaka</p></div></li>
+          <li><span class="when">2026</span><div><b>3rd · AIMIX: IID</b><p>AI &amp; Multimedia Innovation Competition, UiTM Kampus Jasin</p></div></li>
+        </ul>
+        <h3 style="margin-top:36px">Toolkit</h3>
+        <div class="kitg"><div><small>Games</small><p><span>Unity</span><span>C#</span><span>Construct 3</span></p></div><div><small>Web</small><p><span>Java</span><span>JSP</span><span>PHP</span><span>JavaScript</span><span>MySQL</span></p></div><div><small>Data and design</small><p><span>Python</span><span>Photoshop</span><span>Git</span><span>NetBeans</span></p></div><div><small>IT support</small><p><span>Windows imaging</span><span>Domain join</span><span>Hardware repair</span><span>SAP install</span></p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="process">
+  <div class="wrap">
+    <div class="sec" style="margin-top:clamp(48px,7vw,100px)"><h2 class="disp">How I work</h2><span>The same four steps, game or web app</span></div>
+    <div class="process">
+      <div><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="4" y="8" width="22" height="18" fill="none" stroke="#0e0e0e" stroke-width="3"/><rect x="30" y="8" width="22" height="18" fill="none" stroke="#0e0e0e" stroke-width="3"/><rect x="4" y="30" width="22" height="18" fill="#2337ff"/><rect x="30" y="30" width="22" height="18" fill="none" stroke="#0e0e0e" stroke-width="3"/></svg><i>Step 1</i><b>Sketch</b><p>Storyboards, flowcharts and wireframes before any code, so the whole team sees the same thing.</p></div>
+      <div><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M18 14L6 28l12 14M38 14l12 14-12 14" fill="none" stroke="#0e0e0e" stroke-width="4"/><path d="M32 8L24 48" stroke="#2337ff" stroke-width="4"/></svg><i>Step 2</i><b>Build</b><p>Small working pieces first, in Unity or Java, saved to Git so nothing gets lost.</p></div>
+      <div><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="24" cy="24" r="15" fill="none" stroke="#0e0e0e" stroke-width="4"/><path d="M35 35l14 14" stroke="#0e0e0e" stroke-width="5"/><path d="M17 24l5 5 9-10" fill="none" stroke="#2337ff" stroke-width="4"/></svg><i>Step 3</i><b>Test</b><p>Planned test cases and real users. In my FYP, every order is logged so I can see where players struggle.</p></div>
+      <div><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="10" width="44" height="36" fill="none" stroke="#0e0e0e" stroke-width="3"/><path d="M14 22h28M14 30h28M14 38h16" stroke="#2337ff" stroke-width="3"/></svg><i>Step 4</i><b>Document</b><p>Clear write-ups people can follow: specs, design documents, test reports and user guides.</p></div>
+    </div>
+    <div class="now">
+      <small>Right now</small>
+      <ul>
+        <li>Building the adaptive system in Brewing Emotions <span>Final Year Project</span></li>
+        <li>Teaching students to spot online scams <span>Netizen Hero SULAM</span></li>
+        <li>Looking for a 14-week internship <span>From 15 March 2027</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="contact pad" id="contact">
+  <div class="wrap">
+    <small>Hiring an intern for March 2027?</small>
+    <a class="disp mail" href="mailto:nazhanrozaini@gmail.com">Say hello</a>
+    <ul class="clinks">
+      <li><a href="mailto:nazhanrozaini@gmail.com">Email <span>nazhanrozaini@gmail.com</span><b>↗</b></a></li>
+      <li><a href="https://www.linkedin.com/in/muhammadnazhan99">LinkedIn <span>linkedin.com/in/muhammadnazhan99</span><b>↗</b></a></li>
+      <li><a href="https://github.com/nazhanrozaini">GitHub <span>github.com/nazhanrozaini</span><b>↗</b></a></li>
+    </ul>
+    <footer><span>© 2026 Muhammad Nazhan bin Rozaini</span><span>Seremban, Negeri Sembilan</span><a href="#top">Back to top ↑</a></footer>
+  </div>
+</section>
+</main>
+
+<div class="prog" aria-hidden="true"></div>
+<div class="peek" id="peek" aria-hidden="true"></div>
+<div class="cring" aria-hidden="true"><span>OPEN</span></div><div class="cdot" aria-hidden="true"></div>
+<script>
+{
+const fine=window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+const calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ring=document.querySelector('.cring'),dot=document.querySelector('.cdot'),root=document.documentElement;
+if(fine&&ring&&dot){
+  root.classList.add('cc');
+  let mx=-100,my=-100,rx=-100,ry=-100;
+  addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;dot.style.transform=`translate(${mx}px,${my}px) translate(-50%,-50%)`;
+    const t=e.target;
+    const open=t.closest&&t.closest('.index summary');
+    const link=t.closest&&t.closest('a,button,summary,.row');
+    const blue=t.closest&&t.closest('.feature,.contact,.band-dark,.sticker,.row:hover');
+    root.classList.toggle('c-open',!!open&&!open.parentElement.open);
+    root.classList.toggle('c-link',!!link&&!(open&&!open.parentElement.open));
+    root.classList.toggle('on-blue',!!blue);
+    root.classList.remove('c-hide');
+  });
+  addEventListener('mousedown',()=>root.classList.add('c-down'));
+  addEventListener('mouseup',()=>root.classList.remove('c-down'));
+  document.addEventListener('mouseleave',()=>root.classList.add('c-hide'));
+  const loop=()=>{const k=calm?1:.18;rx+=(mx-rx)*k;ry+=(my-ry)*k;ring.style.transform=`translate(${rx}px,${ry}px) translate(-50%,-50%)`;requestAnimationFrame(loop);};
+  loop();
+}
+}
+</script>
+<script>
+{
+const peek=document.getElementById('peek');
+const fine=window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+if(fine&&peek){
+  document.querySelectorAll('.index details').forEach(d=>{
+    const row=d.querySelector('summary .row'),pic=d.querySelector('.pic svg');
+    if(!row||!pic)return;
+    row.addEventListener('mouseenter',()=>{if(d.open)return;peek.innerHTML='';peek.appendChild(pic.cloneNode(true));peek.classList.add('on');});
+    row.addEventListener('mousemove',e=>{peek.style.left=(e.clientX+190)+'px';peek.style.top=(e.clientY-20)+'px';});
+    row.addEventListener('mouseleave',()=>peek.classList.remove('on'));
+    d.addEventListener('toggle',()=>{if(d.open)peek.classList.remove('on');});
+  });
+}
+}
+</script>
+<script>
+{
+const states=[["Engaged","#5fd3a6",124,"Nice pace"],["Frustrated","#ff7a5c",52,"Timer slowed, hint on"],["Bored","#7fb2ff",176,"Harder challenge"]];
+const nm=document.getElementById('hudName'),bar=document.getElementById('hudBar'),tip=document.getElementById('hudTip'),led=document.querySelector('circle.hud-state');
+let i=0;
+const set=()=>{if(!nm)return;const [n,c,w,t]=states[i];nm.textContent=n;nm.setAttribute('fill',c);bar.setAttribute('fill',c);bar.setAttribute('width',w);tip.textContent=t;if(led)led.setAttribute('fill',c);};
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(()=>{i=(i+1)%states.length;set();},2600);}
+}
+</script>
+<script>
+{
+const bar=document.querySelector('.prog');
+const upd=()=>{const h=document.documentElement;const m=h.scrollHeight-h.clientHeight;if(bar)bar.style.transform='scaleX('+(m>0?h.scrollTop/m:0)+')';};
+addEventListener('scroll',upd,{passive:true});upd();
+document.querySelectorAll('#work summary').forEach(s=>{s.addEventListener('click',e=>e.preventDefault());s.tabIndex=-1;});
+}
+</script>
+</body>
+</html>

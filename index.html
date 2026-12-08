@@ -217,6 +217,26 @@ html.c-hide .cdot,html.c-hide .cring{opacity:0}
 @media(max-width:980px){.row{grid-template-columns:2.4em minmax(0,1fr) 4.5em}.row .what{grid-column:2/-1}.row .tools{grid-column:2/-1}.row .yr{grid-row:1;grid-column:3}}
 @media(max-width:860px){.info{grid-template-columns:repeat(2,minmax(0,1fr))}.info div:nth-child(2){border-right:0}.info div:nth-child(3){padding-left:0;border-top:1px solid var(--rule)}.info div:nth-child(4){border-top:1px solid var(--rule)}.statement,.cv{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:minmax(0,1fr)}.how div+div{padding-left:0;border-left:0;border-top:1px solid #ffffff80}}
 @media(max-width:520px){.top nav{display:none}.row{padding-inline:4px}.cv li{grid-template-columns:minmax(0,1fr);gap:2px}.sticker{width:84px;right:16px;top:10px}.sticker .mid{font-size:20px}}
+/* round 5: id card, right now heading */
+.statement{align-items:start}
+.idcard{position:relative;max-width:340px;background:var(--blue);color:#fff;padding:20px 20px 18px;border:2px solid var(--ink);box-shadow:10px 10px 0 var(--ink);transform:rotate(-2.5deg);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.idcard:hover{transform:rotate(0) translateY(-4px);box-shadow:14px 14px 0 var(--ink)}
+.idcard::before{content:"";position:absolute;top:-14px;left:50%;width:56px;height:14px;margin-left:-28px;background:#d9d9d9;border:2px solid var(--ink);border-bottom:0;border-radius:6px 6px 0 0}
+.idtop{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:#dfe3ff;padding-bottom:12px;border-bottom:1px solid #ffffff55}
+.idopen{display:inline-flex;align-items:center;gap:6px;color:#fff;font-weight:600}
+.idopen::before{content:"";width:8px;height:8px;border-radius:50%;background:#5fe39a}
+.idrow{display:flex;gap:14px;align-items:center;margin-top:16px}
+.idmono{flex:none;width:68px;height:68px;display:grid;place-items:center;background:#fff;color:var(--blue);font-size:34px;border-radius:50%}
+.idrow b{display:block;font-size:17px;font-weight:700;line-height:1.25}
+.idrow span{display:block;font-size:14px;color:#dfe3ff;margin-top:4px}
+.idcard dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 14px;margin:18px 0 0}
+.idcard dt{font-size:13px;color:#dfe3ff}
+.idcard dd{margin:2px 0 0;font-size:15px;font-weight:600;line-height:1.3}
+.idcode{height:30px;margin-top:18px;background:repeating-linear-gradient(90deg,#fff 0 2px,transparent 2px 5px,#fff 5px 6px,transparent 6px 9px,#fff 9px 12px,transparent 12px 14px);opacity:.85}
+.nowh b{display:block;font-weight:400;font-size:clamp(40px,4.6vw,68px);line-height:.95}
+.nowh small{display:block;margin-top:8px}
+@media(max-width:860px){.idcard{margin:18px 8px 28px;transform:rotate(-1.5deg)}}
+@media(prefers-reduced-motion:reduce){.idcard,.idcard:hover{transform:none}}
 /* round 4: loader, mobile menu, mood buttons, copy */
 .loader{position:fixed;inset:0;z-index:300;background:var(--blue);color:#fff;display:grid;place-items:center;padding:24px;transition:transform .9s cubic-bezier(.76,0,.24,1);animation:lfail 0s 5s forwards}
 .loader.done{transform:translateY(-100%)}
@@ -386,7 +406,12 @@ html.menu-open .mbtn{background:#fff;color:var(--ink);border-color:#fff}
       <div><small>Internship</small><p>15 March – 18 June 2027</p></div>
     </div>
     <div class="statement">
-      <small>About</small>
+      <div class="idcard" aria-label="About me">
+        <div class="idtop"><span>Student · CS253</span><span class="idopen">Open to intern</span></div>
+        <div class="idrow"><div class="idmono disp" aria-hidden="true">NR</div><div><b>Muhammad Nazhan bin Rozaini</b><span>Multimedia Computing, final year</span></div></div>
+        <dl><div><dt>Campus</dt><dd>UiTM Melaka, Jasin</dd></div><div><dt>CGPA</dt><dd>3.30</dd></div><div><dt>From</dt><dd>Seremban</dd></div><div><dt>Intern</dt><dd>15 Mar – 18 Jun 2027</dd></div></dl>
+        <div class="idcode" aria-hidden="true"></div>
+      </div>
       <div><p>I build things people actually use: <em>a barista game that notices when you're stuck</em>, a device maintenance system for my internship project, and a lot of laptops that all needed to work by Monday.</p><div class="cta"><a class="btn" href="mailto:nazhanrozaini@gmail.com">Email me ↗</a><a class="btn ghost" href="#work">See my work ↓</a></div></div>
     </div>
     <div class="nums" aria-label="By the numbers">
@@ -605,10 +630,10 @@ html.menu-open .mbtn{background:#fff;color:var(--ink);border-color:#fff}
       <div><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="10" width="44" height="36" fill="none" stroke="#0e0e0e" stroke-width="3"/><path d="M14 22h28M14 30h28M14 38h16" stroke="#2337ff" stroke-width="3"/></svg><i>Step 4</i><b>Document</b><p>Clear write-ups people can follow: specs, design documents, test reports and user guides.</p></div>
     </div>
     <div class="now">
-      <small>Right now</small>
+      <div class="nowh"><b class="disp">Right now</b><small>December 2026</small></div>
       <ul>
         <li>Building the adaptive system in Brewing Emotions <span>Final Year Project</span></li>
-        <li>Teaching students to spot online scams <span>Netizen Hero SULAM</span></li>
+        
         <li>Looking for a 14-week internship <span>From 15 March 2027</span></li>
       </ul>
     </div>
